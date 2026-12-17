@@ -1,5 +1,7 @@
 
 # Introduction to Git
+ 
+
 
 ## 1. What is Git?
 
@@ -27,7 +29,7 @@ Git helps us maintain the history of our project and recover previous versions.
 4. Supports collaboration.
 5. Helps developers manage projects efficiently.
 
----
+
 
 ## 3. What is Version Control?
 
@@ -46,7 +48,7 @@ It helps developers track, manage and restore different versions of a project.
 
 Git is a Distributed Version Control System.
 
----
+
 
 ## 4. What is a Repository?
 
@@ -57,7 +59,7 @@ A Repository (Repo) is a place where Git stores and tracks project files and the
 1. Local Repository: Stored on our computer.
 2. Remote Repository: Hosted on platforms like GitHub.
 
----
+
 
 ## 5. Difference Between Git and GitHub
 
@@ -69,7 +71,6 @@ A Repository (Repo) is a place where Git stores and tracks project files and the
 | Works locally | Supports collaboration |
 
 
----
 
 ## 6. Important Interview Questions
 
