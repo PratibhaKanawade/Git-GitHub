@@ -64,6 +64,14 @@ git config --global user.email "your-email@example.com"
 
 GitHub account email or GitHub noreply email can be used.
 
+- What is GitHub Noreply Email?
+
+A GitHub noreply email is a special email address provided by GitHub.
+It allows developers to make commits without exposing their personal email address publicly.
+
+It is useful for protecting email privacy while working on public repositories.
+
+
 ## 4. What is --global?
 
 The --global option applies the configuration to all Git repositories belonging to the current user account.
