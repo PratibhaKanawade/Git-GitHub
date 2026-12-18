@@ -64,6 +64,7 @@ git config --global user.email "your-email@example.com"
 
 GitHub account email or GitHub noreply email can be used.
 
+
 #### What is GitHub Noreply Email?
 
 A GitHub noreply email is a special email address provided by GitHub.
