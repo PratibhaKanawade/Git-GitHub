@@ -45,7 +45,22 @@ Example:
 *.log
 ```
 
-### C. License
+### C. .gitkeep
+A .gitkeep file is used to keep an empty folder in a Git repository.
+
+Example:
+
+```bash
+images/
+    .gitkeep
+```
+
+-  Git does not track empty folders.
+- .gitkeep is usually an empty file.
+- It helps keep an empty folder in GitHub.
+
+
+### D. License
 
 A license explains how others are allowed to use, modify, and distribute a project.
 
