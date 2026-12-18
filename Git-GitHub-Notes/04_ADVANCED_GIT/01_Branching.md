@@ -83,10 +83,9 @@ git switch feature
 
 Now we can work on the feature independently.
 
-### Diagram:
+###  Git Branching Diagram:
 
-![Git Branching Diagram](images/git-branching.png)
-
+![Git Branching Diagram](../images/git-branching.png):
 
 
 ## 5. Interview Questions
