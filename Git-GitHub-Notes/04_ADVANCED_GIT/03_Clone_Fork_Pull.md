@@ -27,7 +27,7 @@ git clone https://github.com/username/project.git
 
 **In simple words:** It allows us to make changes to our own copy without directly changing the original repository.
 
-### Steps to Fork
+### Steps to Fork:
 
 1. Open someone's repository on GitHub.
 2. Click the Fork button.
