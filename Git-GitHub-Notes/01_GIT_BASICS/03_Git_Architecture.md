@@ -77,7 +77,7 @@ It allows us to store our project online and collaborate with other developers.
 ## 6. Git Workflow
 
 The basic Git workflow is:
-
+```bash
 Working Directory
         |
         | git add
@@ -91,7 +91,7 @@ Local Repository
         | git push
         v
 Remote Repository (GitHub)
-
+```
 
 ## 7. Important Git Commands
 
