@@ -10,6 +10,7 @@ Git is a free and open-source Distributed Version Control System (DVCS) used to 
 In simple words, Git helps us maintain the history of our code. If we make a mistake, we can go back to an earlier version of our project.
 
 
+
 ## 2. Why do we need Git?
 
 Imagine we are developing a software project.
