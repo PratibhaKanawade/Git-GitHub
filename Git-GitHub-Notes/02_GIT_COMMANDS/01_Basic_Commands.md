@@ -39,10 +39,11 @@ Configure email:
 git config --global user.email "your-email@example.com"
 ```
 
-Check username:
+Check username and email:
 
 ```bash
 git config user.name
+git config user.email
 ```
 
 ### C. git init
