@@ -80,8 +80,12 @@ Suppose we want to develop a feature separately.
 git branch feature
 git switch feature
 ```
-
 Now we can work on the feature independently.
+
+
+### Git Branching Diagram
+
+![Git Branching Diagram](Git-Branching.png)
 
 
 ## 5. Interview Questions
