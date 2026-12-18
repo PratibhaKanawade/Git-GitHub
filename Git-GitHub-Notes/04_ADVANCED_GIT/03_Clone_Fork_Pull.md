@@ -37,6 +37,7 @@ git clone https://github.com/username/project.git
 **Note:** Fork is a GitHub feature, not a normal Git terminal command.
 
 
+
 ## 3. What is Git Pull?
 
 **Definition:** `git pull` is used to download the latest changes from a remote repository and integrate them into the current local branch.
