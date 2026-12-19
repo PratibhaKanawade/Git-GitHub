@@ -49,15 +49,29 @@ git branch feature
 
 - D. Switch to Another Branch
 
+1. git switch is the modern command specifically for switching branches.
+2. git checkout is the older command that can switch branches and restore files.
+
+
 ```bash
-git switch feature
+git switch branch-name
+```
+OR
+
+```bash
+git checkout branch-name
 ```
 
 - E. Create and Switch to a New Branch
 
 ```bash
-git switch -c feature
+git switch -c branch-name
 ```
+OR
+
+```bash
+git checkout -b branch-name
+``` 
 
 - F. Rename a Branch
 
@@ -68,19 +82,19 @@ git branch -m new-name
 - G. Delete a Branch
 
 ```bash
-git branch -d feature
+git branch -d branch-name
 ```
 
 
 ### 4. Example:
 
-Suppose we want to develop a feature separately.
+Suppose we want to develop a feature branch separately.
 
 ```bash
 git branch feature
 git switch feature
 ```
-Now we can work on the feature independently.
+Now we can work on the feature branch independently.
 
 
 ### Git Branching Diagram
