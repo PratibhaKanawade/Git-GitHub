@@ -50,6 +50,8 @@ git push origin main
 - It preserves the history of both branches.
 - It can be created when both branches have new commits.
 
+
+
 ### Interview Questions
 
 **Q1. What is a merge commit?**
