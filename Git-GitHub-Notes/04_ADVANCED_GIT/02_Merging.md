@@ -56,7 +56,8 @@ A three-way merge happens when both branches have new commits. Git combines thei
 | Uses `git branch`. | Uses `git merge`. |
 
 
-### Git Merging Diagram
+### Git Merging Diagram:
+
 
 ![Git Merging Diagram](Git-Merging.png)
 
