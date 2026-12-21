@@ -15,6 +15,7 @@
 ### Understanding Rebase Diagram:
 
 
+
 ![Git Rebase Diagram](Git-Rebase.png)
 
 
