@@ -1,7 +1,7 @@
 
 # Merge Commits
 
-## 1. Merge Commits
+## 1.What is Merge Commits?
 
 **Definition:** A merge commit is a special commit created when Git merges two branches that have different histories.
 

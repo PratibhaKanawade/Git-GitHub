@@ -1,6 +1,6 @@
 # Git Rebase
 
-## 2. Git Rebase
+## 2.What is Git Rebase?
 
 **Definition:** `git rebase` is used to move or replay commits from one branch onto another branch.
 
