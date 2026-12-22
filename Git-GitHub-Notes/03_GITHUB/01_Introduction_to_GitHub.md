@@ -9,6 +9,16 @@
 Git manages our code and its history, while GitHub allows us to store our code online.
 
 
+### Some other alternative of Github are:
+
+- Gitlab
+- Bitbucket
+- Azure Repos
+-Gitea
+
+But mainstream popular tool these days is Github.
+
+
 ## 2. Why do we use GitHub?
 
 1. **Code Storage:** Store projects online.
